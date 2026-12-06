@@ -42,9 +42,3 @@
 
 Hedera Certified Developer Associate · Hedera Certified Foundation · AWS Academy Cloud Foundations
 
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anasbenibrahim&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anasbenibrahim&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
