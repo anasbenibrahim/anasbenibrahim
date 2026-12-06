@@ -28,9 +28,9 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| **SmartSupport** *(private)* | Customer-support platform: microservices, AI analysis, Jenkins CI/CD and Prometheus/Grafana monitoring | Spring Boot · React · Python · Docker · Jenkins · Grafana |
+| [**SmartSupport**](https://github.com/anasbenibrahim/SmartSupport) | Customer-support platform: microservices, AI analysis, Jenkins CI/CD and Prometheus/Grafana monitoring | Spring Boot · React · Python · Docker · Jenkins · Grafana |
 | [**CV Management**](https://github.com/anasbenibrahim/CV-management) | Microservices app for the CV lifecycle with CV–mission matching (TF-IDF) | Spring Boot · Spring Cloud · JWT |
-| **Netpulse** *(private)* | IoT network monitoring platform: firmware, MQTT, AI module, web frontend and Jenkins CI | C++ · MQTT · Python · Jenkins |
+| [**Netpulse**](https://github.com/anasbenibrahim/Netpulse) | IoT network monitoring platform: firmware, MQTT, AI module, web frontend and Jenkins CI | C++ · MQTT · Python · Jenkins |
 | [**Portfolio**](https://benibrahimanas.netlify.app/) | Personal portfolio website | Next.js · React · TypeScript |
 
 ## Experience
